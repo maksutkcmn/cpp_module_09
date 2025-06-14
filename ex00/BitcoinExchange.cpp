@@ -4,7 +4,6 @@
 #include <sstream>
 #include <cstdlib>
 #include <iomanip>
-#include <cctype>
 
 BitcoinExchange::BitcoinExchange() {}
 
